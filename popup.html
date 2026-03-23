@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Save Snippet</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <h3>Save Snippet</h3>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </div>
+
+    <textarea id="textField" placeholder="Selected text"></textarea>
+    <input type="text" id="urlField" placeholder="Page URL" />
+
+    <label for="category">Category:</label>
+    <select id="category">
+      <option value="Technical">Technical</option>
+      <option value="Research">Research</option>
+      <option value="General">General</option>
+    </select>
+
+    <label for="visibility">Visibility:</label>
+    <select id="visibility">
+      <option value="private">Private</option>
+      <option value="public">Public</option>
+    </select>
+
+    <label for="group">Group (optional):</label>
+    <select id="group">
+      <option value="none">None</option>
+      <option value="Group1">Group 1</option>
+      <option value="Group2">Group 2</option>
+    </select>
+
+    <button id="saveBtn">Save Snippet</button>
+  </div>
+
+  <!-- Toast container div (hidden by default) -->
+  <div id="toast"></div>
+
+  <script src="libs/firebase-app-compat.js"></script>
+  <script src="libs/firebase-firestore-compat.js"></script>  
+  <script src="libs/firebase-auth-compat.js"></script> 
+  <script src="firebaseConfig.js"></script>
+  <script src="popup.js"></script>   <!-- your main popup logic -->
+</body>
+</html>

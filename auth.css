@@ -1,0 +1,77 @@
+/* auth.css */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .container {
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    width: 320px;
+    text-align: center;
+    box-sizing: border-box; /* Important for padding + width */
+  }
+  
+  .container h3 {
+    margin-bottom: 25px;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  input[type="email"],
+  input[type="password"],
+  button#loginBtn {
+    width: 100%;
+    box-sizing: border-box; /* Ensure padding doesn't add extra width */
+  }
+  
+  input[type="email"],
+  input[type="password"] {
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1.8px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+    display: block;
+  }
+  
+  input[type="email"]:focus,
+  input[type="password"]:focus {
+    border-color: #4a90e2;
+    outline: none;
+  }
+  
+  button#loginBtn {
+    padding: 12px 15px;
+    background-color: #008080;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    display: block;
+  }
+  
+  button#loginBtn:hover {
+    background-color: #128c91;
+  }
+  
+  #error {
+    margin-top: 10px;
+    color: #e74c3c;
+    font-size: 14px;
+    min-height: 18px;
+    font-weight: 500;
+  }
+  

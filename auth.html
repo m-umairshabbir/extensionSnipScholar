@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login - SnipScholar</title>
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body>
+  <div class="container">
+    <h3>Login</h3>
+    <input type="email" id="email" placeholder="Email" />
+    <input type="password" id="password" placeholder="Password" />
+    <button id="loginBtn">Login</button>
+    <div id="error" style="color: red; margin-top: 10px;"></div>
+  </div>
+
+  <script src="libs/firebase-app-compat.js"></script>
+  <script src="libs/firebase-auth-compat.js"></script>  
+  <script src="firebaseConfig.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
